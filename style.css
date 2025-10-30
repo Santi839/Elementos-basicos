@@ -1,0 +1,480 @@
+/* --- VARIABLES DE COLOR (ALTO CONTRASTE) --- */
+:root {
+    --bg-color: #0d1117;       /* Fondo (Casi negro) */
+    --card-bg: #161b22;       /* Fondo de tarjetas (Gris oscuro) */
+    --text-color: #e6edf3;    /* Texto principal (Casi blanco) */
+    --text-muted: #8b949e;    /* Texto secundario (Gris claro) */
+    --border-color: #30363d;   /* Bordes */
+    --accent-blue: #58a6ff;     /* Acento primario (Azul brillante) */
+    --accent-green: #3fb950;    /* Acento (Verde) */
+    --accent-red: #f85149;      /* Acento (Rojo) */
+    --accent-purple: #bc8cff;   /* Acento (Púrpura) */
+    --accent-yellow: #e3b341;   /* Acento (Amarillo) */
+}
+
+/* --- ESTILOS GLOBALES --- */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.7;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+h1, h2, h3, h4 {
+    font-weight: 900;
+    color: var(--text-color);
+}
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+a:hover {
+    text-decoration: underline;
+}
+hr {
+    border: none;
+    border-top: 1px solid var(--border-color);
+    margin: 40px 0;
+}
+
+/* --- ENCABEZADO Y PIE DE PÁGINA (CORREGIDO) --- */
+header {
+    background: var(--card-bg); /* Fondo oscuro */
+    color: var(--text-muted);    /* Color de texto claro (para el <p>) */
+    padding: 2.5rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color); /* Borde sutil */
+}
+header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    color: var(--accent-blue); /* Título con color de acento */
+}
+header p {
+    font-size: 1.2rem;
+    margin: 5px 0 0;
+    opacity: 1; 
+    color: var(--text-muted); /* Color gris claro */
+}
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background: var(--card-bg);
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+}
+
+/* --- LISTA DE POSTS (INDEX) --- */
+.post-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+@media (min-width: 768px) {
+    .post-list {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+.post-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 25px;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.post-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-blue);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.post-card h3 {
+    margin: 10px 0 10px;
+    color: var(--text-color);
+}
+.post-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+.card-icon {
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 5px 8px;
+    border-radius: 4px;
+    background: var(--border-color);
+    color: var(--accent-blue);
+    display: inline-block;
+}
+
+/* --- PÁGINA DE ARTÍCULO INDIVIDUAL --- */
+.article-header {
+    text-align: center;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+.article-header h1 {
+    font-size: 3rem;
+    background: linear-gradient(90deg, var(--accent-blue), var(--accent-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+}
+.article-header .back-link {
+    font-weight: 700;
+}
+.article-content {
+    background: var(--card-bg);
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+@media (min-width: 768px) {
+    .article-content {
+        padding: 50px;
+    }
+}
+
+/* --- CONTENEDOR DE MEDIOS INTERACTIVOS --- */
+.interactive-content {
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    overflow: hidden; /* Para contener los elementos */
+}
+.interactive-content h4 {
+    margin-top: 0;
+    color: var(--accent-blue);
+    font-size: 1.3rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+/* === ESTILOS POSTS 1-4 (EXISTENTES) === */
+
+/* 1. INFOGRAFÍA SVG */
+.svg-infographic { /* ... (estilos existentes) ... */ }
+.svg-infographic .svg-bg { fill: var(--card-bg); }
+.svg-infographic .svg-circle { transition: transform 0.3s ease, fill 0.3s ease; cursor: pointer; }
+.svg-infographic .svg-circle-1 { fill: var(--accent-blue); }
+.svg-infographic .svg-circle-2 { fill: var(--accent-green); }
+.svg-infographic .svg-circle-3 { fill: var(--accent-red); }
+.svg-infographic .svg-text { font-family: 'Inter', sans-serif; font-weight: 900; font-size: 1.5rem; fill: var(--bg-color); text-anchor: middle; pointer-events: none; }
+.svg-infographic .svg-line { stroke: var(--text-muted); stroke-width: 2; stroke-dasharray: 4 4; }
+.svg-infographic .svg-group:hover .svg-circle { transform: scale(1.1); }
+.svg-infographic .svg-group:hover .svg-circle-1 { fill: #8ec3ff; }
+.svg-infographic .svg-group:hover .svg-circle-2 { fill: #7ee08a; }
+.svg-infographic .svg-group:hover .svg-circle-3 { fill: #ff8c86; }
+
+/* 2. PÓSTER CSS */
+.css-poster { display: grid; grid-template-columns: 1fr; grid-template-rows: auto auto auto auto; gap: 15px; background: var(--bg-color); padding: 20px; border-radius: 5px; border: 2px solid var(--text-color); }
+.poster-title { grid-column: 1 / -1; text-align: center; font-size: 2.5rem; font-weight: 900; color: var(--accent-yellow); border-bottom: 2px dashed var(--accent-yellow); padding-bottom: 15px; }
+.poster-box { border: 2px solid; padding: 20px; border-radius: 4px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.poster-box:hover { transform: scale(1.03); box-shadow: 0 0 20px var(--border-color); }
+.poster-box h5 { font-size: 1.4rem; margin-top: 0; margin-bottom: 10px; }
+.poster-box.legislativa { border-color: var(--accent-blue); color: var(--accent-blue); }
+.poster-box.ejecutiva { border-color: var(--accent-green); color: var(--accent-green); }
+.poster-box.judicial { border-color: var(--accent-purple); color: var(--accent-purple); }
+@media (min-width: 768px) {
+    .css-poster { grid-template-columns: repeat(3, 1fr); grid-template-rows: auto 1fr; }
+    .poster-title { grid-column: 1 / 4; }
+}
+
+/* 3. ENTREVISTA JSON */
+#interview-container { display: flex; flex-direction: column; gap: 15px; max-height: 400px; overflow-y: auto; padding: 10px; }
+.chat-bubble { max-width: 75%; padding: 12px 18px; border-radius: 15px; line-height: 1.5; }
+.chat-bubble .speaker-name { font-weight: 700; font-size: 0.8rem; margin-bottom: 5px; opacity: 0.8; }
+.chat-bubble.speaker-a { background-color: var(--accent-blue); color: var(--bg-color); border-bottom-left-radius: 4px; align-self: flex-start; }
+.chat-bubble.speaker-a .speaker-name { color: var(--bg-color); }
+.chat-bubble.speaker-b { background-color: var(--border-color); color: var(--text-color); border-bottom-right-radius: 4px; align-self: flex-end; }
+
+/* 4. ANIMACIÓN CANVAS */
+#principles-canvas { width: 100%; height: 250px; background-color: var(--bg-color); border-radius: 4px; cursor: pointer; }
+
+
+/* === ESTILOS POSTS 5-12 (NUEVOS) === */
+
+/* --- 5. ARTE CSS: URNA ELECTORAL --- */
+.css-ballot-box {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background: var(--text-color);
+    border: 5px solid var(--text-muted);
+    border-radius: 5px;
+    margin: 40px auto;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.css-ballot-box::before { /* Ranura */
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 10px;
+    background: var(--bg-color);
+    border: 2px solid var(--border-color);
+    border-radius: 5px;
+    z-index: 10;
+}
+.ballot {
+    position: absolute;
+    width: 80px;
+    height: 40px;
+    background: #fff;
+    border: 1px solid var(--accent-blue);
+    left: 50%;
+    transform: translateX(-50%) translateY(-30px);
+    top: 25px;
+    transition: transform 0.5s ease-out;
+    cursor: pointer;
+    z-index: 5;
+    text-align: center;
+    line-height: 40px;
+    font-weight: 700;
+    color: var(--bg-color);
+    font-size: 0.8rem;
+}
+.css-ballot-box:hover .ballot {
+    transform: translateX(-50%) translateY(100px);
+}
+
+/* --- 6. FICHAS JSON: SISTEMA VERDAD --- */
+#sistema-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+@media (min-width: 768px) {
+    #sistema-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.sistema-card {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    background: var(--card-bg);
+    transition: border-color 0.3s;
+}
+.sistema-card:hover {
+    border-color: var(--accent-green);
+}
+.sistema-card h5 {
+    font-size: 1.2rem;
+    color: var(--accent-green);
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.sistema-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* --- 7. ESQUEMA CSS: ORG. TERRITORIAL --- */
+.css-org-territorial {
+    text-align: center;
+}
+.org-level {
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: 900;
+    font-size: 1.5rem;
+    margin: 15px auto;
+    max-width: 400px;
+}
+.org-level-1 { /* Nación */
+    background: var(--accent-red);
+    color: var(--bg-color);
+}
+.org-level-2 { /* Departamentos */
+    background: var(--accent-blue);
+    color: var(--bg-color);
+}
+.org-level-3 { /* Municipios */
+    background: var(--accent-green);
+    color: var(--bg-color);
+}
+.org-arrow {
+    font-size: 2rem;
+    color: var(--text-muted);
+}
+
+/* --- 8. MENÚ SVG: PARTICIPACIÓN --- */
+.svg-radial-menu {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    display: block;
+    font-family: 'Inter', sans-serif;
+}
+.svg-radial-menu .rl-center-circle {
+    fill: var(--accent-purple);
+    cursor: default;
+}
+.svg-radial-menu .rl-center-text {
+    fill: var(--bg-color);
+    font-weight: 900;
+    font-size: 14px;
+    text-anchor: middle;
+}
+.svg-radial-menu .rl-segment {
+    fill: var(--card-bg);
+    stroke: var(--accent-purple);
+    stroke-width: 2;
+    cursor: pointer;
+    transition: fill 0.3s ease, transform 0.2s ease;
+}
+.svg-radial-menu .rl-segment:hover {
+    fill: var(--accent-purple);
+    transform: scale(1.05);
+}
+.svg-radial-menu .rl-segment-text {
+    fill: var(--text-color);
+    font-size: 10px;
+    font-weight: 700;
+    text-anchor: middle;
+    pointer-events: none; /* Clic atraviesa al segmento */
+}
+.svg-radial-menu .rl-segment:hover + .rl-segment-text {
+    fill: var(--bg-color);
+}
+
+/* --- 9. GRÁFICA CANVAS: FINANZAS --- */
+#finanzas-canvas {
+    width: 100%;
+    height: 300px;
+    background-color: var(--bg-color);
+    border-radius: 4px;
+}
+
+/* --- 10. ORGANIGRAMA: FUNCIÓN PÚBLICA --- */
+.css-org-chart {
+    text-align: center;
+    padding: 20px 0;
+}
+.org-chart-node {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 15px 25px;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 0 auto;
+    font-weight: 700;
+}
+.org-chart-node.level-1 {
+    background: var(--accent-yellow);
+    color: var(--bg-color);
+    border: none;
+}
+.org-chart-children {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+    position: relative;
+}
+/* Líneas conectores */
+.org-chart-children::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 20px;
+    background: var(--text-muted);
+}
+.org-chart-node.level-2 {
+    position: relative;
+}
+.org-chart-node.level-2::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 20px;
+    background: var(--text-muted);
+}
+.org-chart-children::after {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: calc(50% - 100px); /* Ajustar según el gap */
+    width: 200px; /* Ajustar según el gap */
+    height: 1px;
+    background: var(--text-muted);
+}
+
+/* --- 11. ARTE CSS: BANDERA --- */
+.css-flag-container {
+    background: var(--bg-color);
+    padding: 30px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.css-flag {
+    width: 100%;
+    max-width: 400px;
+    height: 200px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+}
+.flag-yellow {
+    height: 50%;
+    background: #FFCD00; /* Amarillo */
+}
+.flag-blue {
+    height: 25%;
+    background: #003087; /* Azul */
+}
+.flag-red {
+    height: 25%;
+    background: #C8102E; /* Rojo */
+}
+
+/* --- 12. CHAT JSON: DERECHOS --- */
+#derechos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 10px;
+}
+/* Re-usamos .chat-bubble, .speaker-a, .speaker-b */
+/* Nuevos colores para este chat */
+.chat-bubble.speaker-c {
+    background-color: var(--accent-purple);
+    color: var(--bg-color);
+    border-bottom-left-radius: 4px;
+    align-self: flex-start;
+}
+.chat-bubble.speaker-c .speaker-name { color: var(--bg-color); }
+
+.chat-bubble.speaker-d {
+    background-color: var(--border-color);
+    color: var(--text-color);
+    border-bottom-right-radius: 4px;
+    align-self: flex-end;
+}

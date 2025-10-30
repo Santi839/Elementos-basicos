@@ -1,0 +1,32 @@
+{
+  "participants": {
+    "a": "Entrevistador (Estudiante)",
+    "b": "Experto en Órganos de Control"
+  },
+  "dialogue": [
+    {
+      "speaker": "a",
+      "line": "Bienvenido. ¿Por qué existen los órganos de control si ya tenemos las 3 ramas del poder?"
+    },
+    {
+      "speaker": "b",
+      "line": "Es una gran pregunta. Las ramas se controlan entre sí, pero se necesitan entidades externas que vigilen a TODAS las ramas, incluyendo al gobierno."
+    },
+    {
+      "speaker": "a",
+      "line": "Entiendo. ¿Cuál es la diferencia entre Procuraduría y Contraloría?"
+    },
+    {
+      "speaker": "b",
+      "line": "Simple: La Procuraduría vigila la CONDUCTA de los funcionarios (Control Disciplinario). La Contraloría vigila la PLATA (Control Fiscal)."
+    },
+    {
+      "speaker": "a",
+      "line": "¿Y la Defensoría del Pueblo?"
+    },
+    {
+      "speaker": "b",
+      "line": "La Defensoría es diferente. No sanciona, su rol es proteger y promover los Derechos Humanos de los ciudadanos frente a abusos del mismo Estado."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "componentes": [
+    {
+      "sigla": "JEP",
+      "descripcion": "Justicia Especial para la Paz. Investiga y juzga a miembros de FARC, Fuerza Pública y civiles por crímenes graves durante el conflicto."
+    },
+    {
+      "sigla": "CEV",
+      "descripcion": "Comisión de la Verdad. Su objetivo fue esclarecer los patrones y causas del conflicto armado, sin juzgar, para contribuir a la no repetición."
+    },
+    {
+      "sigla": "UBPD",
+      "descripcion": "Unidad de Búsqueda de Personas Desaparecidas. Dirige y coordina la búsqueda humanitaria de personas desaparecidas en el conflicto."
+    }
+  ]
+}

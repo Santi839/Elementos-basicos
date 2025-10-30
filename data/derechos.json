@@ -1,0 +1,40 @@
+{
+  "participants": {
+    "c": "Estudiante",
+    "d": "Constitución (Simulada)"
+  },
+  "dialogue": [
+    {
+      "speaker": "c",
+      "line": "Hola, ¿cómo se clasifican los derechos?"
+    },
+    {
+      "speaker": "d",
+      "line": "Hola. Pueden verse por 'Generaciones'. La 1ª Generación son los Derechos Fundamentales."
+    },
+    {
+      "speaker": "c",
+      "line": "¿Cómo cuáles?"
+    },
+    {
+      "speaker": "d",
+      "line": "Derecho a la VIDA, a la LIBERTAD de expresión, al VOTO. Son derechos civiles y políticos que protegen tu libertad."
+    },
+    {
+      "speaker": "c",
+      "line": "Entendido. ¿Y la 2ª Generación?"
+    },
+    {
+      "speaker": "d",
+      "line": "Son los Derechos Sociales (DESC). Buscan la igualdad. Por ejemplo, derecho a la SALUD, a la EDUCACIÓN y a un TRABAJO digno."
+    },
+    {
+      "speaker": "c",
+      "line": "¿Y la 3ª Generación?"
+    },
+    {
+      "speaker": "d",
+      "line": "Son los Derechos Colectivos y del Ambiente. Protegen a la comunidad. Por ejemplo, el derecho a un AMBIENTE SANO y a la PAZ."
+    }
+  ]
+}
